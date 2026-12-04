@@ -2,7 +2,6 @@ class Solution(object):
     def minEatingSpeed(self, piles, h):
         left=1
         right=max(piles)
-        minn=piles[0]
         res=right
         while left<=right:
             mid=(left+right)//2
